@@ -1,0 +1,23 @@
+services:
+  nginx:
+    image: webdevops/php-nginx:8.6
+    container_name: nginx
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - /http/servicios/nginx/html:/app
+      - /http/servicios/nginx/config:/opt/docker/etc/nginx/
+    environment:
+      - WEB_DOCUMENT_INDEX=index.php index.html
+    restart: unless-stopped
+
+  apache2:
+    image: ubuntu/apache2:latest
+    container_name: apache2
+    ports:
+      - "8080:80"
+    volumes:
+      - /http/servicios/apache2/html:/var/www/html/
+      - /http/servicios/apache2/config:/etc/apache2/
+    restart: unless-stopped
