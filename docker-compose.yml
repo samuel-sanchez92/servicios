@@ -6,8 +6,8 @@ services:
       - "80:80"
       - "443:443"
     volumes:
-      - /http/servicios/nginx/html:/app
-      - /http/servicios/nginx/config:/opt/docker/etc/nginx/
+      - /http/nginx/html:/app
+      - /http/nginx/config:/opt/docker/etc/nginx/
     environment:
       - WEB_DOCUMENT_INDEX=index.php index.html
     restart: unless-stopped
@@ -18,6 +18,6 @@ services:
     ports:
       - "8080:80"
     volumes:
-      - /http/servicios/apache2/html:/var/www/html/
-      - /http/servicios/apache2/config:/etc/apache2/
+      - /http/apache2/html:/var/www/html/
+      - /http/apache2/config:/etc/apache2/
     restart: unless-stopped
