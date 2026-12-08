@@ -1,0 +1,6 @@
+# Claves privadas TLS
+*.key
+
+# Otros secretos
+.env
+.env.*
