@@ -1,6 +1,6 @@
 # Claves privadas TLS
 *.key
-
+nginx/config/ssl/
 # Otros secretos
 .env
 .env.*
