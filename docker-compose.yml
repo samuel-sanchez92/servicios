@@ -21,3 +21,13 @@ services:
       - /http/apache2/html:/var/www/html/
       - /http/apache2/config:/etc/apache2/
     restart: unless-stopped
+  
+  dns:
+    image: ubuntu/bind9:latest
+    container_name: dns
+    ports:
+      - "53:53/udp"
+      - "53:53/tcp"
+    volumes:
+      - /http/bind9:/etc/bind
+    restart: unless-stopped
