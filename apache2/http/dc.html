@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DC Comics</title>
+
+    <style>
+
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #eeeeee;
+           
+        }
+
+        header {
+            background-color: #174a80;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: #333333;
+            padding: 12px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 15px;
+        }
+
+        main {
+            width: 85%;
+            margin: 20px auto;
+        }
+
+        h2 {
+            text-align: center;
+            color: #000000;
+        }
+
+        h3 {
+            text-align: center;
+            color: #ffffff;
+        }
+
+        /* PERSONAJES */
+
+        .personajes {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .personaje {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            width: 700px;
+            max-width: 100%;
+        }
+
+        .personaje img {
+            width: 170px;
+            height: auto;
+            object-fit: contain;
+           
+        }
+
+        .personaje-info {
+            text-align: center;
+        }
+
+        .personaje-info h2 {
+            margin-top: 10px;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background-color: #333333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 30px;
+        }
+
+
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>DC COMICS</h1>
+        <p>UNIVERSO DC</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#personajes">Personajes</a>
+        <a href="#informacion">Información</a>
+    </nav>
+
+    <main>
+
+        <section id="inicio">
+
+            <h2>¿Qué es DC?</h2>
+
+            <p>
+                Es una editorial de cómics estadounidense. Forma parte de DC Entertainment,
+                una de las empresas que conforman Skydance Corporation, la cual a su vez
+                es propiedad de Skydance Corporation. Fue fundada en 1934 bajo el nombre
+                National Allied Publications, para luego tomar el nombre de Detective
+                Comics, Inc. en 1938.
+
+                Entre algunos de sus personajes más emblemáticos se encuentran Superman,
+                Batman y Wonder Woman. Su sede principal estuvo situada históricamente
+                en la ciudad de Nueva York, pero desde 2015 mudaron sus oficinas a la
+                ciudad de Burbank, California.
+            </p>
+
+        </section>
+
+        <section id="personajes">
+
+            <h2>Personajes principales</h2><br><br>
+
+            <div class="personajes">
+
+                <!-- SUPERMAN -->
+
+                <div class="personaje">
+
+                    <img src="https://upload.wikimedia.org/wikipedia/en/3/35/Supermanflying.png"
+                         alt="Superman">
+
+                    <div class="personaje-info">
+
+                        <h2>SUPERMAN</h2>
+
+                        <p>
+                            Es un extraterrestre del planeta Krypton que posee poderes como volar,
+                            superfuerza y visión láser. Utiliza sus habilidades para proteger
+                            a la humanidad, luchar contra el mal y defender la justicia.
+                        </p>
+
+                    </div>
+
+                </div>
+                <br>
+                <br>
+
+                <!-- BATMAN -->
+
+                <div class="personaje">
+
+                    <img src="https://thumb.wikimedia.org/wikipedia/en/thumb/8/83/Batman_Detective_Comics_1000_Variant.jpg/250px-Batman_Detective_Comics_1000_Variant.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail"
+                         alt="Batman">
+
+                    <div class="personaje-info">
+
+                        <h2>BATMAN</h2>
+
+                        <p>
+                            Es un millonario que combate el crimen en Gotham City utilizando
+                            su inteligencia, habilidades y tecnología. A diferencia de otros
+                            superhéroes, no tiene poderes sobrenaturales y lucha por la justicia
+                            para proteger a los inocentes.
+                        </p>
+
+                    </div>
+
+                </div>
+                <br>
+                <br>
+
+                <!-- WONDER WOMAN -->
+
+                <div class="personaje">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBxthFQDXKlUesnWyA_aRMc9ZmPkfrVOXPXEKP-i9a56wfsttB3w4z2a1G&s=10"
+                         alt="Wonder Woman">
+
+                    <div class="personaje-info">
+
+                        <h2>WONDER WOMAN</h2>
+
+                        <p>
+                            Es una princesa amazona de la isla de Temiscira y posee
+                            superfuerza, velocidad y habilidades de combate.
+                            Lucha por la justicia, la paz y la protección de la humanidad.
+                        </p>
+
+                    </div>
+
+                </div>
+                <br>
+                <br>
+
+                <!-- FLASH -->
+
+                <div class="personaje">
+
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-f4g3ZOcsZsP4DHXccGjAKHIJeEwguURzQEWEBUBOlsYGQ79DTIvUDA&s=10"
+                         alt="Flash">
+
+                    <div class="personaje-info">
+
+                        <h2>FLASH</h2>
+
+                        <p>
+                            Tiene el poder de correr a una velocidad sobrehumana,
+                            incluso viajar en el tiempo. Utiliza su supervelocidad
+                            para combatir el crimen, salvar vidas y proteger el mundo.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+        <footer id="informacion">
+
+            <h3>Más información</h3>
+
+            <p>
+                Algunos de los personajes de DC forman parte de la Liga de la
+                Justicia, un grupo que trabaja junto para defender el planeta.
+            </p>
+
+        </footer>
+
+    </main>
+
+</body>
+</html>
