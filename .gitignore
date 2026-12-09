@@ -1,0 +1,8 @@
+# Claves privadas TLS
+*.key
+nginx/config/ssl/
+.env
+.env.*
+nginx/config/ssl/*
+
+!nginx/config/ssl/.gitkeep

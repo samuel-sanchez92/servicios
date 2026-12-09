@@ -1,0 +1,15 @@
+$TTL 86400
+
+@   IN  SOA ns.servicios.local. admin.servicios.local. (
+        2026120901 ; Serial
+        3600       ; Refresh
+        1800       ; Retry
+        604800     ; Expire
+        86400      ; Negative Cache TTL
+)
+
+@       IN  NS  ns.servicios.local.
+
+ns      IN  A   54.147.44.2
+marvel  IN  A   54.147.44.2
+dc      IN  A   54.147.44.2

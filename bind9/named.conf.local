@@ -1,0 +1,4 @@
+zone "servicios.local" {
+    type master;
+    file "/etc/bind/db.servicios.local";
+};
